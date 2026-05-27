@@ -1,0 +1,2 @@
+DEFAULT_MODEL_NAME = "xgboost"
+API_VERSION = "0.1.0"
